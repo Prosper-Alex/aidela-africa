@@ -197,7 +197,7 @@ const AppHeader = () => {
 
   return (
     <header className="sticky top-0 z-50 border-b border-slate-100 bg-white/95">
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-3 py-3.5 sm:px-5 lg:px-6">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-3 py-3.5 sm:px-5 lg:px-6align-centefle align-center justify-center2 r">
         <Link to="/" className="flex items-center gap-3 sm:gap-4">
           <div className="flex h-12 w-12 items-center justify-center rounded-lg border border-slate-100 bg-white p-1.5 shadow-sm md:h-15 md:w-15 md:p-2">
             <img
@@ -226,13 +226,13 @@ const AppHeader = () => {
           </nav>
 
           {isAuthenticated ? (
-            <div className="relative" ref={profileRef}>
+            <div className="relative align-center" ref={profileRef}>
               <button
                 type="button"
                 onClick={() => setProfileOpen((open) => !open)}
                 aria-expanded={profileOpen}
                 aria-haspopup="menu"
-                className="inline-flex h-11 items-center gap-2 rounded-full border border-slate-200 bg-white px-3 text-sm font-semibold text-slate-700 transition hover:border-secondary hover:bg-secondary/5 hover:text-secondary">
+                className="inline-flex h-11 align-center justify-center items-center gap-2 rounded-full border border-slate-200 bg-white px-3 text-sm font-semibold text-slate-700 transition hover:border-secondary hover:bg-secondary/5 hover:text-secondary">
                 <UserCircle2 className="h-5 w-5" />
                 <span className="hidden md:block">
                   {user?.name?.split(" ")[0] || "Profile"}
